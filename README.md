@@ -21,7 +21,6 @@
   <a href="#-features">Features</a> •
   <a href="#-engine-architecture">Architecture</a> •
   <a href="#-controls">Controls</a> •
-  <a href="README.zh-CN.md">中文文档</a>
 </p>
 
 <p align="center">
@@ -157,9 +156,8 @@ npm run lang-check   # verify all 6 languages are complete & consistent
 
 <p align="center">
   <b>Made by Kamlesh Singh Kotwal</b><br/>
-  <sub>Local standalone edition — zero external links or redirects.</sub>
+  
 </p>
 
-- **Branding & Local Build:** **Kamlesh Singh Kotwal**
-- **License:** Released under the [MIT License](LICENSE).
-- **Font:** Subset of [LXGW WenKai](https://github.com/lxgw/LxgwWenKai) under the SIL Open Font License 1.1.
+- **Created By:** **Kamlesh Singh Kotwal**
+
